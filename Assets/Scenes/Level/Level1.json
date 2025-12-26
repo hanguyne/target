@@ -1,0 +1,30 @@
+{
+  "levelName": "Màn chơi 1",
+  "allQueueSpawnData": [
+    {
+      "queueName": "Left_Lane", 
+      "spawnBatches": [
+        { "prefabKey": "Item_Red", "quantity": 20 },
+        { "prefabKey": "Item_Blue", "quantity": 12 }
+      ]
+    },
+    {
+      "queueName": "Middle_Lane",
+      "spawnBatches": [
+        { "prefabKey": "Item_Red", "quantity": 12 },
+        { "prefabKey": "Item_Blue", "quantity": 12 }
+      ]
+    },
+    {
+      "queueName": "Right_Lane",
+      "spawnBatches": [
+        { "prefabKey": "Item_Red", "quantity": 8 },
+        { "prefabKey": "Item_Blue", "quantity": 16 }
+      ]
+    }
+  ],
+  "levelGates": [
+    { "gatePrefabKey": "Gate_Red", "requiredAmount": 16 },
+    { "gatePrefabKey": "Gate_Green", "requiredAmount": 20 }
+  ]
+}
